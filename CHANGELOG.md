@@ -1,3 +1,13 @@
+## [1.3.71](https://github.com/vidavidorra/renovate/compare/v1.3.70...v1.3.71) (2026-11-30)
+
+### Miscellaneous Chores
+
+- **deps:** update dependency lint-staged to v17.6.2 ([ae45040](https://github.com/vidavidorra/renovate/commit/ae450406f42e08d16ac5eda4bf299f6a048bf724))
+
+### Bug Fixes
+
+- **deps:** update renovatebot/github-action action to v46.3.15 ([aca8ecc](https://github.com/vidavidorra/renovate/commit/aca8ecc8c8f083e5d414a1e0f7884af250ebcc27))
+
 ## [1.3.70](https://github.com/vidavidorra/renovate/compare/v1.3.69...v1.3.70) (2026-11-24)
 
 ### Miscellaneous Chores
